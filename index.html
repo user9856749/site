@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bob Vergauwen — Modeling &amp; Simulation Engineer</title>
+    <meta
+      name="description"
+      content="Curriculum vitae of Bob Vergauwen — Modeling &amp; Simulation Engineer specializing in physics-based and hybrid modeling, digital twins, numerical optimization (CasADi), and system identification."
+    />
+    <link rel="canonical" href="https://vergauwen.me/" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://vergauwen.me/" />
+    <meta
+      property="og:title"
+      content="Bob Vergauwen — Modeling &amp; Simulation Engineer"
+    />
+    <meta
+      property="og:description"
+      content="Physics-based &amp; hybrid modeling, digital twins, large-scale CasADi optimization, and system identification (MATLAB &amp; Python)."
+    />
+
+    <!-- Typography (Inter + JetBrains Mono with graceful system fallbacks) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- Apply saved theme before paint to avoid flash -->
+    <script>
+      (function () {
+        var saved = localStorage.getItem("theme");
+        if (saved === "light" || saved === "dark") {
+          document.documentElement.setAttribute("data-theme", saved);
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <nav class="topbar" aria-label="Primary navigation">
+      <div class="topbar-inner">
+        <a class="brand" href="#top">Bob Vergauwen</a>
+        <ul class="nav-links">
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#publications">Publications</a></li>
+          <li><a href="#skills">Skills</a></li>
+        </ul>
+        <div class="topbar-actions">
+          <button
+            type="button"
+            class="btn"
+            onclick="window.print()"
+            aria-label="Print or save CV as PDF"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <polyline points="6 9 6 2 18 2 18 9" />
+              <path
+                d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"
+              />
+              <rect x="6" y="14" width="12" height="8" />
+            </svg>
+            Print / PDF
+          </button>
+          <button
+            type="button"
+            class="btn btn-icon"
+            id="theme-toggle"
+            aria-label="Toggle color theme"
+            title="Toggle color theme"
+          >
+            <svg
+              id="theme-icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2" />
+              <path d="M12 20v2" />
+              <path d="m4.93 4.93 1.41 1.41" />
+              <path d="m17.66 17.66 1.41 1.41" />
+              <path d="M2 12h2" />
+              <path d="M20 12h2" />
+              <path d="m6.34 17.66-1.41 1.41" />
+              <path d="m19.07 4.93-1.41 1.41" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <main id="main" class="container">
+      <!-- Header -->
+      <header id="top" class="hero">
+        <h1 class="hero-name">Bob Vergauwen</h1>
+        <p class="hero-role">Modeling &amp; Simulation Engineer</p>
+        <p class="hero-tagline">
+          Physics-Based &amp; Hybrid Modeling &middot; Digital Twins &middot;
+          Numerical Optimization &middot; System Identification
+        </p>
+
+        <ul class="contact-row" aria-label="Contact information">
+          <li>
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+            <span>Bornem, Belgium</span>
+          </li>
+          <li>
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <rect width="20" height="16" x="2" y="4" rx="2" />
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+            </svg>
+            <a href="mailto:bob@vergauwen.me">bob@vergauwen.me</a>
+          </li>
+          <li>
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path
+                d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
+              />
+              <rect width="4" height="12" x="2" y="9" />
+              <circle cx="4" cy="4" r="2" />
+            </svg>
+            <a
+              href="https://www.linkedin.com/in/bob-vergauwen"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              linkedin.com/in/bob-vergauwen
+            </a>
+          </li>
+          <li>
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="10" />
+              <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
+              <path d="M2 12h20" />
+            </svg>
+            <a href="https://vergauwen.me">vergauwen.me</a>
+          </li>
+        </ul>
+      </header>
+
+      <!-- Profile -->
+      <section class="section" aria-labelledby="profile-heading">
+        <h2 id="profile-heading" class="section-title">Profile</h2>
+        <p class="profile-text">
+          Modeling &amp; Simulation Engineer with 3 years of industry experience
+          architecting physics-based simulation engines and digital-twin
+          components at Atlas Copco Airpower, backed by 7+ years of doctoral
+          research in system identification, state-space modeling, and control
+          at KU Leuven. Experienced in coupled heat-and-mass-transfer PDE
+          modeling, graph-based gas network simulation, large-scale CasADi
+          optimization, and V&amp;V&mdash;delivering production MATLAB and
+          Python simulation tools adopted across 4 teams in 3 divisions and
+          integrated into global calculation platforms.
+        </p>
+        <ul class="competency-list" aria-label="Core competencies">
+          <li>Physics-Based Simulation &amp; PDE Modeling</li>
+          <li>Digital Twin Architecture</li>
+          <li>Graph-Based Network Flow Modeling</li>
+          <li>Large-Scale Optimization (CasADi)</li>
+          <li>System Identification &amp; Control</li>
+          <li>Verification &amp; Validation (V&amp;V)</li>
+          <li>Scientific Software Engineering</li>
+          <li>Web App Deployment</li>
+        </ul>
+      </section>
+
+      <!-- Experience -->
+      <section id="experience" class="section" aria-labelledby="experience-heading">
+        <h2 id="experience-heading" class="section-title">Experience</h2>
+
+        <article class="entry">
+          <div class="entry-header">
+            <h3 class="entry-org">Atlas Copco Airpower</h3>
+            <span class="entry-date">Jan 2024 &ndash; Present</span>
+          </div>
+          <div class="entry-meta">
+            <span class="entry-role">
+              Calculation Engineer &mdash; Modeling &amp; Simulation (Gas Treatment / Dryer Media)
+            </span>
+            <span class="entry-location">Wilrijk, Belgium</span>
+          </div>
+          <ul class="entry-bullets">
+            <li>
+              <strong>Simulation Engine &amp; Digital Twin Component:</strong>
+              Designed and developed a MATLAB-based physics simulation engine
+              for coupled heat and mass transfer PDEs (discretized via the
+              Method of Lines), integrated into a larger graph-based gas network
+              as a core component of Atlas Copco&rsquo;s digital twin
+              architecture.
+            </li>
+            <li>
+              <strong>Adsorption Toolbox (End-to-End Digital Workflow):</strong>
+              Played a key role within a multidisciplinary team in developing
+              the <em>Adsorption Toolbox</em>&mdash;a unified, reproducible
+              workflow taking raw material characterization measurements through
+              data-quality checks to calibrated material models and optimized
+              product designs.
+            </li>
+            <li>
+              <strong>Large-Scale Optimization &amp; Product Releases:</strong>
+              Architected a large-scale numerical optimization framework using
+              CasADi for product design optimization and developed new
+              physics-based material models supporting new product launches.
+            </li>
+            <li>
+              <strong>Verification &amp; Validation (V&amp;V):</strong>
+              Verified numerical solvers and component models against scientific
+              literature benchmarks and validated end-to-end simulation behavior
+              against experimental test data.
+            </li>
+            <li>
+              <strong>Enterprise Adoption &amp; Front-End Integration:</strong>
+              Deployed interactive front-end interfaces via MATLAB Web App
+              Builder and integrated core simulation code into Atlas
+              Copco&rsquo;s global calculation tools, used across
+              <strong>4 teams in 3 divisions</strong> as well as Sales and
+              gas-treatment engineering teams.
+            </li>
+            <li>
+              <strong>Software Engineering Practices:</strong>
+              Maintained production simulation codebases with Git version
+              control, automated testing, technical documentation, and peer code
+              reviews.
+            </li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <div class="entry-header">
+            <h3 class="entry-org">KU Leuven</h3>
+            <span class="entry-date">Oct 2016 &ndash; Dec 2023</span>
+          </div>
+          <div class="entry-meta">
+            <span class="entry-role">
+              Doctoral Researcher &mdash; Systems &amp; Control (ESAT&ndash;STADIUS)
+            </span>
+            <span class="entry-location">Leuven, Belgium</span>
+          </div>
+          <ul class="entry-bullets">
+            <li>
+              Conducted fundamental and applied mathematical research on the
+              identification and description of multidimensional commuting
+              state-space models and descriptor systems.
+            </li>
+            <li>
+              Executed applied industrial consulting projects involving modeling
+              and temperature control of production processes and data-driven
+              indoor air quality estimation.
+            </li>
+            <li>
+              Taught and evaluated university courses in
+              <em>System Identification and Modeling</em> and
+              <em>Systems and Control</em>, presenting complex mathematical
+              modeling methods and evaluating engineering work.
+            </li>
+            <li>
+              Developed and published open-source mathematical programming and
+              subspace identification software in Python (<code>ndn4sid</code>
+              on PyPI).
+            </li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- Education -->
+      <section id="education" class="section" aria-labelledby="education-heading">
+        <h2 id="education-heading" class="section-title">Education</h2>
+
+        <article class="entry">
+          <div class="entry-header">
+            <h3 class="entry-org">MSc in Mathematical Engineering</h3>
+            <span class="entry-date">2014 &ndash; 2016</span>
+          </div>
+          <div class="entry-meta">
+            <span class="entry-role">KU Leuven</span>
+            <span class="entry-location">Leuven, Belgium</span>
+          </div>
+          <p class="entry-desc">
+            Dutch program &mdash; Focus on system identification, numerical
+            methods, optimization, and machine learning.
+          </p>
+          <p class="entry-desc">
+            <strong>Master&rsquo;s thesis:</strong> Identification of linear
+            dynamical parameter-varying systems with applications in the
+            determination of the flutter speed of an aeroplane.
+          </p>
+        </article>
+
+        <article class="entry">
+          <div class="entry-header">
+            <h3 class="entry-org">BSc in Physics</h3>
+            <span class="entry-date">2011 &ndash; 2014</span>
+          </div>
+          <div class="entry-meta">
+            <span class="entry-role">KU Leuven</span>
+            <span class="entry-location">Leuven, Belgium</span>
+          </div>
+          <p class="entry-desc">
+            General bachelor&rsquo;s degree in physics with option in pure
+            mathematics.
+          </p>
+        </article>
+      </section>
+
+      <!-- Open-Source Projects -->
+      <section id="projects" class="section" aria-labelledby="projects-heading">
+        <h2 id="projects-heading" class="section-title">Open-Source Projects</h2>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-head">
+              <h3 class="project-name">
+                <a
+                  href="https://pypi.org/project/ndn4sid/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  ndn4sid
+                </a>
+              </h3>
+              <span class="badge">PyPI</span>
+            </div>
+            <p class="project-desc">
+              Open-source Python package for multidimensional time-series
+              subspace identification and mathematical programming, developed
+              during doctoral research at KU Leuven.
+            </p>
+            <a
+              class="project-link"
+              href="https://pypi.org/project/ndn4sid/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View on PyPI &rarr;
+            </a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-head">
+              <h3 class="project-name">
+                <a
+                  href="https://www.ctan.org/pkg/simplenodes"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  simplenodes
+                </a>
+              </h3>
+              <span class="badge">CTAN</span>
+            </div>
+            <p class="project-desc">
+              Open-source LaTeX package distributed in TeX Live and MiKTeX for
+              building clean TikZ-based node diagrams and flow graphs with
+              minimal boilerplate.
+            </p>
+            <a
+              class="project-link"
+              href="https://www.ctan.org/pkg/simplenodes"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View on CTAN &rarr;
+            </a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-head">
+              <h3 class="project-name">
+                <a
+                  href="https://orgmode.org/worg/contributors.html"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Emacs Org-mode
+                </a>
+              </h3>
+              <span class="badge">Contributor</span>
+            </div>
+            <p class="project-desc">
+              Open-source contributor to the Emacs Org-mode ecosystem for
+              literate programming, technical documentation, and reproducible
+              research workflows.
+            </p>
+            <a
+              class="project-link"
+              href="https://orgmode.org/worg/contributors.html"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Contributors list &rarr;
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <!-- Publications -->
+      <section
+        id="publications"
+        class="section"
+        aria-labelledby="publications-heading"
+      >
+        <h2 id="publications-heading" class="section-title">Publications</h2>
+        <ol class="pub-list">
+          <li>Heat and thermal response in nonequilibrium systems</li>
+          <li>
+            Identificeren van multivariabele lineaire parameter vari&euml;rende
+            modellen toegepast op fluttermetingen
+          </li>
+          <li>
+            Data-driven modeling techniques for indoor CO<sub>2</sub> estimation
+          </li>
+          <li>
+            Order estimation of two dimensional systems based on rank decisions
+          </li>
+        </ol>
+      </section>
+
+      <!-- Technical Skills -->
+      <section id="skills" class="section" aria-labelledby="skills-heading">
+        <h2 id="skills-heading" class="section-title">Technical Skills</h2>
+        <dl class="skills-list">
+          <div class="skill-group">
+            <dt>Modeling, Simulation &amp; Optimization</dt>
+            <dd>
+              MATLAB (expert), CasADi, Simulink, System Identification Toolbox,
+              PDE/ODE Numerical Methods (Method of Lines), Python (NumPy, SciPy
+              &mdash; author of
+              <a
+                href="https://pypi.org/project/ndn4sid/"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><code>ndn4sid</code></a
+              >), R (basic)
+            </dd>
+          </div>
+          <div class="skill-group">
+            <dt>Software Engineering &amp; Tooling</dt>
+            <dd>
+              Git, Automated Testing, Code Reviews, Technical Documentation,
+              MATLAB Web App Builder, Django &amp; React, Bash (Linux / macOS),
+              LaTeX (<a
+                href="https://www.ctan.org/pkg/simplenodes"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><code>simplenodes</code></a
+              >), AI-assisted development &amp; agentic workflows
+            </dd>
+          </div>
+          <div class="skill-group">
+            <dt>Hardware &amp; Prototyping</dt>
+            <dd>
+              Arduino, Raspberry Pi, custom-built FPV racing quadcopter
+            </dd>
+          </div>
+        </dl>
+      </section>
+
+      <!-- Languages, Volunteering & Interests -->
+      <section class="section" aria-labelledby="additional-heading">
+        <h2 id="additional-heading" class="section-title">Additional</h2>
+        <div class="info-grid">
+          <div class="info-block">
+            <h3>Languages</h3>
+            <p>
+              <strong>Dutch:</strong> Native<br />
+              <strong>English:</strong> Fluent
+            </p>
+          </div>
+          <div class="info-block">
+            <h3>Volunteering</h3>
+            <p>
+              External jury member for graduation projects
+              (<em>Techniek-Wetenschappen</em>), OLVP Bornem
+            </p>
+          </div>
+          <div class="info-block">
+            <h3>Interests</h3>
+            <p>
+              Open-source software, sailing, and FPV drone building
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>&copy; Bob Vergauwen &middot; Belgian (eligible to work in Belgium / EU)</span>
+      <span>
+        <a href="mailto:bob@vergauwen.me">bob@vergauwen.me</a>
+        &middot;
+        <a
+          href="https://www.linkedin.com/in/bob-vergauwen"
+          target="_blank"
+          rel="noopener noreferrer"
+          >LinkedIn</a
+        >
+      </span>
+    </footer>
+
+    <script>
+      (function () {
+        var btn = document.getElementById("theme-toggle");
+        var icon = document.getElementById("theme-icon");
+
+        var sunPaths =
+          '<circle cx="12" cy="12" r="4"/>' +
+          '<path d="M12 2v2"/><path d="M12 20v2"/>' +
+          '<path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/>' +
+          '<path d="M2 12h2"/><path d="M20 12h2"/>' +
+          '<path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/>';
+
+        var moonPaths =
+          '<path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>';
+
+        function isDark() {
+          var attr = document.documentElement.getAttribute("data-theme");
+          if (attr === "dark") return true;
+          if (attr === "light") return false;
+          return window.matchMedia("(prefers-color-scheme: dark)").matches;
+        }
+
+        function syncIcon() {
+          icon.innerHTML = isDark() ? sunPaths : moonPaths;
+        }
+
+        syncIcon();
+
+        btn.addEventListener("click", function () {
+          var next = isDark() ? "light" : "dark";
+          document.documentElement.setAttribute("data-theme", next);
+          localStorage.setItem("theme", next);
+          syncIcon();
+        });
+      })();
+    </script>
+  </body>
+</html>
